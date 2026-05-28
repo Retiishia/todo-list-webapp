@@ -1,0 +1,134 @@
+:root {
+  --input-border: #ccc;
+  --primary-color: #007bff;
+  --danger-color: red;
+  --bg-color: #f4f4f4;
+  --container-color: white;
+  --text-color: black;
+  --button-color: #007bff;
+}
+
+body.dark-mode {
+  --bg-color: #1e1e1e;
+  --container-color: #2b2b2b;
+  --text-color: white;
+  --button-color: #4a90e2;
+  --input-border: #555;
+}
+
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    width: 500px;
+    max-width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: var(--container-color);
+    border: 1px solid black;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+#clear {
+    background-color : var(--danger-color);
+    color: white;
+}
+
+input {
+    background : var(--container-color);
+    color: var(--text-color);
+    border: 1px solid var(--input-border);
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+input:focus {
+    border-color: #007bff
+}
+
+li {
+    background: var(--container-color);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    transition : 0.2s;
+}
+
+.delete-btn {
+    background-color: var(--danger-color);
+}
+
+.action-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-text {
+    flex: 1;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.active-filter {
+    background-color: #2563eb;
+    border: 2px solid white;
+}
+
+.empty-message {
+    text-align: center;
+    opacity: 0.7;
+    padding: 20px;
+    font-style: italic;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+body, .container, input, li, button {
+    transition: background-color 0.3s, color 0.3s;
+}
